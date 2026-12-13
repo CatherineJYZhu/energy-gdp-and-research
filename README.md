@@ -1,6 +1,22 @@
-# Energy, GDP and Research
+# Data Cleaning and Merging
 
-I merged three datasets by country and counted how many countries were lost in the merge. For the 15 countries ranked highest by SCImago in energy research, I ranked average GDP from 2006 to 2015 and calculated how much GDP changed for the sixth country on that list. I found the average energy supply per person, the country with the highest share of renewable electricity and the country with the highest self-citation rate. I estimated each country’s population, identified the third largest and checked how closely citable documents per person correlated with energy supply per person. I also flagged countries at or above the median renewable share, summarized population by continent, counted countries in five renewable share ranges by continent and formatted population estimates with commas.
+I answered these 13 questions for the Module 3 assignment in *Introduction to Data Science in Python* on Coursera. The functions below follow the same order, from `answer_one()` to `answer_thirteen()`.
+
+1. How can I clean up country names and merge the energy, GDP and SCImago datasets to get the top 15 countries in energy research?
+2. How many countries drop out if we keep only those that appear in all three datasets?
+3. How do the top 15 countries rank by average GDP from 2006 to 2015?
+4. For the country ranked sixth by average GDP, how much did GDP change between 2006 and 2015?
+5. What’s the average energy supply per person across the 15 countries?
+6. Which country gets the largest share of its electricity from renewable sources, and what’s that share?
+7. Which country has the highest ratio of self-citations to total citations, and what’s the ratio?
+8. Based on total energy supply and energy supply per person, which country has the third-largest estimated population?
+9. How strongly are citable documents per person and energy supply per person correlated?
+10. Which countries are at or above the median share of renewable electricity?
+11. How many of the 15 countries are on each continent, and what are the total, mean and standard deviation of their estimated populations?
+12. If we split renewable electricity shares into five equal-width ranges, how many countries on each continent fall into each range?
+13. How can I display each population estimate with commas between groups of three digits?
+
+## My code
 
 ```python
 import pandas as pd
